@@ -1,0 +1,830 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>乖乖的塞着今天不准拿出来_乖乖的塞着今天不准拿出来怎么玩_乖乖的塞着今天不准拿出来体验攻略</title>
+<meta name="description" content="乖乖的塞着今天不准拿出来，一份关于这把城市小伞的玩法指南：从伞型挑选、塞持姿势到雨天行走与收纳，教你安稳塞进包袋，一天不取也别慌。">
+<meta name="keywords" content="乖乖的塞着今天不准拿出来,乖乖的塞着今天不准拿出来,雨伞收纳,通勤雨具">
+<meta name="author" content="乖乖的塞着今天不准拿出来">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="乖乖的塞着今天不准拿出来_雨伞收纳与雨天通勤指南">
+<meta property="og:description" content="乖乖的塞着今天不准拿出来，一份关于雨伞收纳、雨天行走与通勤装备的实用指南。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="#">
+<style>
+:root{
+  --brand:#2b6c6f;
+  --brand-dark:#1e4d50;
+  --brand-light:#e6f0f0;
+  --accent:#c96a3f;
+  --accent-light:#f7e6dc;
+  --ink:#1d2a2b;
+  --ink-soft:#4d6062;
+  --muted:#7a8b8d;
+  --bg:#f6f9f9;
+  --card:#ffffff;
+  --line:#dbe6e6;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,77,80,.10);
+  --shadow-hover:0 12px 34px rgba(31,77,80,.18);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,0.95rem + 0.2vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+button{font:inherit;cursor:pointer;}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,249,249,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.7rem 1.1rem;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.logo{
+  font-weight:800;color:var(--brand-dark);
+  font-size:clamp(.95rem,0.85rem + 0.5vw,1.15rem);
+  letter-spacing:.01em;line-height:1.3;
+  max-width:60%;display:inline-flex;align-items:center;gap:.45rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  flex:0 0 auto;
+}
+.nav-toggle{
+  display:inline-flex;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;align-items:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--brand-dark);border-radius:2px;transition:.25s;}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.main-nav{display:none;}
+.main-nav.open{display:block;position:absolute;left:0;right:0;top:100%;background:var(--card);border-bottom:1px solid var(--line);padding:.6rem 1.1rem 1rem;box-shadow:var(--shadow);}
+.main-nav ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.15rem;}
+.main-nav a{display:block;padding:.6rem .5rem;border-radius:10px;color:var(--ink);font-weight:600;}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+
+/* Layout */
+.wrap{max-width:1180px;margin:0 auto;padding:0 1.1rem;}
+section{padding:2.6rem 0;}
+h1,h2,h3{line-height:1.35;color:var(--ink);}
+h1{font-size:clamp(1.5rem,1.15rem + 1.8vw,2.5rem);margin:.2rem 0 .8rem;font-weight:800;}
+h2{font-size:clamp(1.25rem,1.05rem + 1vw,1.75rem);margin:0 0 1rem;font-weight:800;}
+h3{font-size:clamp(1.02rem,0.95rem + .4vw,1.22rem);margin:0 0 .5rem;font-weight:700;}
+p{margin:0 0 1rem;color:var(--ink-soft);}
+.lead{font-size:1.05em;color:var(--ink);}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--accent);background:var(--accent-light);padding:.25rem .7rem;border-radius:999px;
+  text-transform:uppercase;margin-bottom:.7rem;
+}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1200px 400px at 85% -10%,rgba(43,108,111,.18),transparent 60%),
+    linear-gradient(180deg,#eef5f5,#f6f9f9);
+  padding:2.2rem 0 2.6rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;gap:1.8rem;align-items:center;}
+.hero-copy p{max-width:46em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.25rem;border-radius:999px;font-weight:700;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;text-decoration:none;
+}
+.btn:hover{transform:translateY(-2px);text-decoration:none;}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover{background:var(--brand-dark);color:#fff;box-shadow:var(--shadow-hover);}
+.btn-ghost{background:var(--card);color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{background:var(--brand-light);color:var(--brand-dark);}
+.hero-figure{
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+  border:1px solid var(--line);background:var(--card);
+}
+.hero-figure img{width:100%;aspect-ratio:16/11;object-fit:cover;}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1.3rem;
+}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:.85rem .7rem;text-align:center;
+}
+.stat b{display:block;font-size:clamp(1.1rem,1rem + .6vw,1.5rem);color:var(--brand-dark);}
+.stat span{font-size:.8rem;color:var(--muted);}
+
+/* Search + filter */
+.tools{margin-bottom:1.4rem;}
+.search-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:.9rem;}
+.search-row input{
+  flex:1 1 240px;min-width:0;padding:.75rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);color:var(--ink);font-size:1rem;
+}
+.search-row input::placeholder{color:var(--muted);}
+.search-row input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(43,108,111,.15);outline:none;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  padding:.42rem .9rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  transition:.18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.filter-hint{font-size:.85rem;color:var(--muted);margin-top:.7rem;min-height:1.2em;}
+
+/* Cards */
+.grid{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c6dcdc;}
+.card-media img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.35rem;flex:1;}
+.tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+  color:var(--brand-dark);background:var(--brand-light);padding:.2rem .6rem;border-radius:999px;
+}
+.card h3{margin-top:.3rem;}
+.card p{font-size:.94rem;margin-bottom:.6rem;}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.5rem;flex-wrap:wrap;}
+.small{font-size:.82rem;color:var(--muted);}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+  font-size:.85rem;font-weight:700;color:var(--ink-soft);display:inline-flex;gap:.35rem;align-items:center;
+  transition:.18s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent);}
+.like-btn.liked{background:var(--accent-light);border-color:var(--accent);color:var(--accent);}
+
+/* Steps */
+.steps{display:grid;gap:1rem;counter-reset:step;}
+.step{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.1rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-.7rem;left:1rem;
+  width:2rem;height:2rem;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;
+  display:flex;align-items:center;justify-content:center;font-size:.95rem;
+  box-shadow:var(--shadow);
+}
+.step h3{margin-top:.5rem;}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:.95rem 1.05rem;
+  font-weight:700;color:var(--ink);display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{flex:0 0 auto;color:var(--brand);font-weight:800;transition:transform .2s ease;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;}
+.faq-a p{padding:0 1.05rem 1rem;margin:0;font-size:.95rem;}
+.faq-item.open .faq-a{max-height:420px;}
+
+/* Comment / interactive */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem;box-shadow:var(--shadow);
+}
+.panel-actions{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.6rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.5rem .95rem;
+  font-size:.88rem;font-weight:700;color:var(--ink-soft);transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-light);}
+.mini-btn.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:none;gap:.8rem;}
+.comment-list.show{display:grid;}
+.comment{
+  border-left:3px solid var(--brand-light);padding:.2rem 0 .2rem .8rem;
+}
+.comment b{color:var(--ink);}
+.comment p{margin:.15rem 0 0;font-size:.92rem;}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:1.4rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.1rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow-hover);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:99;max-width:90vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* Table */
+.table-scroll{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:var(--card);}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem;}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;white-space:nowrap;}
+tr:last-child td{border-bottom:0;}
+td{color:var(--ink-soft);}
+
+/* Footer */
+.site-footer{
+  background:var(--brand-dark);color:#d6e6e6;padding:2.2rem 0 1.2rem;margin-top:1rem;
+}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem;}
+.site-footer p,.site-footer li{color:#bfd6d6;font-size:.9rem;}
+.footer-grid{display:grid;gap:1.4rem;grid-template-columns:1fr;}
+.footer-links{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;}
+.footer-links a{color:#d6e6e6;}
+.footer-links a:hover{color:#fff;}
+.copyright{border-top:1px solid rgba(255,255,255,.16);margin-top:1.4rem;padding-top:.9rem;font-size:.82rem;color:#a9c4c4;}
+
+/* Back to top */
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:var(--card);color:var(--brand-dark);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:.25s;
+}
+.to-top.show{opacity:1;visibility:visible;}
+.to-top:hover{background:var(--brand);color:#fff;}
+
+/* Media queries */
+@media (min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (min-width:768px){
+  .hero-grid{grid-template-columns:1.05fr .95fr;}
+  .hero{padding:3rem 0 3.2rem;}
+}
+@media (min-width:900px){
+  .nav-toggle{display:none;}
+  .main-nav{display:block;position:static;background:transparent;border:0;box-shadow:none;padding:0;}
+  .main-nav ul{flex-direction:row;gap:.15rem;align-items:center;}
+  .main-nav a{padding:.5rem .85rem;font-size:.92rem;}
+  .main-nav a:hover{background:var(--brand-light);}
+}
+@media (min-width:1024px){
+  .grid{grid-template-columns:repeat(3,1fr);}
+  .steps{grid-template-columns:repeat(3,1fr);}
+  .footer-grid{grid-template-columns:2fr 1fr 1fr;}
+  section{padding:3.2rem 0;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="乖乖的塞着今天不准拿出来 首页">
+      <span class="dot" aria-hidden="true"></span>
+      <span>乖乖的塞着今天不准拿出来</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="打开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#picks">伞具精选</a></li>
+        <li><a href="#howto">收纳指南</a></li>
+        <li><a href="#compare">参数对比</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">参与互动</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow">雨天通勤 · 雨伞收纳</span>
+        <h1 id="heroTitle">乖乖的塞着今天不准拿出来：一把小伞的整天收纳法</h1>
+        <p class="lead">“乖乖的塞着今天不准拿出来”不是一句玩笑话，而是很多通勤族、学生与户外爱好者对随身雨伞的日常要求。它讲的是：雨具要利落地放进包袋或收纳筒，整天不松脱、不滴水、不碍手，需要时又能一手抽出来。</p>
+        <p>我们把这句话当成一套可执行的方法：先选对伞型，再练好塞持姿势，最后让收纳件与行程匹配。下面从伞骨结构、包袋隔层到雨天行走，逐条拆开来讲，帮助你真正把“乖乖的塞着今天不准拿出来”落到每天出门的那五分钟里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">看看伞具精选</a>
+          <a class="btn btn-ghost" href="#howto">学习收纳姿势</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div class="stat" role="listitem"><b>6+</b><span>伞型维度</span></div>
+          <div class="stat" role="listitem"><b>24h</b><span>全天随身</span></div>
+          <div class="stat" role="listitem"><b>3</b><span>关键姿势</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519692933481-e162a57d6721?auto=format&fit=crop&w=1000&q=70" alt="雨天街道上行人将折叠伞稳稳收进背包侧袋的场景" loading="lazy" width="1000" height="688">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <span class="eyebrow">品牌主张</span>
+      <h2 id="aboutTitle">关于“乖乖的塞着今天不准拿出来”</h2>
+      <p>“乖乖的塞着今天不准拿出来”最初来自一群每天挤地铁、赶公交的年轻人。他们在通勤包里塞一把小伞，要求很简单：雨天不狼狈，晴天不添乱；伞要待在该待的位置，不翻滚、不戳书、不把电脑弄湿。于是这句话成了一个约定：伞可以随行，但要守规矩。</p>
+      <p>我们把这种约定整理成三层含义。第一层是<strong>位置感</strong>，伞固定在包里某个格子，取放路径最短；第二层是<strong>状态感</strong>，收伞后不滴水、不散开，湿伞符和内袋能各就各位；第三层是<strong>节奏感</strong>，出门前检查一次，一整天不取出来也别慌，因为它已经乖乖地在原位。</p>
+      <p>围绕“乖乖的塞着今天不准拿出来”这个主题，我们调研了通勤、旅行、校园、登山四类场景，逐一记录伞具从背包取出与归还的动作。结果很一致：真正的痛点不在伞本身，而在收纳路径是否顺手。凡是让用户愿意多花三秒去整理的设计，最终都会被放弃；能被“塞进去就不管”的产品，才会被长期使用。</p>
+      <p>因此在这份品牌指南里，我们不追求花哨概念，只讲三件事：伞型怎么选、怎么塞得稳、怎么让湿伞不影响其他物品。“乖乖的塞着今天不准拿出来”不是要你憋着不用，而是在提醒你，一把被妥善安置的伞，能在需要的时候立刻出现。</p>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picksTitle">
+    <div class="wrap">
+      <span class="eyebrow">伞具精选</span>
+      <h2 id="picksTitle">六类适合牢牢收纳的伞具</h2>
+      <p class="lead">搜索或点选标签，快速查看适合“乖乖的塞着今天不准拿出来”的伞型。所有卡片均按收纳友好度排序。</p>
+      <div class="tools">
+        <div class="search-row">
+          <label class="sr-only" for="searchInput" style="position:absolute;left:-9999px;">搜索伞具</label>
+          <input id="searchInput" type="search" placeholder="搜索伞型、场景或关键词，例如：通勤、轻量、防风" autocomplete="off">
+          <button class="mini-btn" id="clearSearch" type="button">清空</button>
+        </div>
+        <div class="chips" role="group" aria-label="伞具标签筛选">
+          <button class="chip active" data-filter="all" type="button">全部</button>
+          <button class="chip" data-filter="通勤" type="button">通勤</button>
+          <button class="chip" data-filter="轻量" type="button">轻量</button>
+          <button class="chip" data-filter="防风" type="button">防风</button>
+          <button class="chip" data-filter="旅行" type="button">旅行</button>
+          <button class="chip" data-filter="校园" type="button">校园</button>
+        </div>
+        <p class="filter-hint" id="filterHint" aria-live="polite"></p>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-tags="通勤 轻量">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d?auto=format&fit=crop&w=800&q=70" alt="三折通勤伞收在电脑包侧袋中，伞身紧凑不鼓包" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">通勤 · 轻量</span>
+            <h3>三折通勤伞</h3>
+            <p>长度约 22 厘米，能塞进电脑包侧袋不鼓包。适合“乖乖的塞着今天不准拿出来”整日随身，伞柄挂环方便固定在格内。</p>
+            <div class="card-foot">
+              <span class="small">收纳友好度 ★★★★★</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">128</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="轻量 旅行">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="超轻五折伞放在旅行背包前袋，旁边是护照与充电宝" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">轻量 · 旅行</span>
+            <h3>超轻五折伞</h3>
+            <p>重量约 180 克，折叠后仅手掌长。旅行时塞进前袋，来回托运不占空间，符合“乖乖的塞着今天不准拿出来”的减负思路。</p>
+            <div class="card-foot">
+              <span class="small">收纳友好度 ★★★★☆</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">96</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="防风 通勤">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=70" alt="防风长柄伞靠在玄关收纳筒中，伞骨结实" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">防风 · 通勤</span>
+            <h3>防风加强长柄伞</h3>
+            <p>八骨玻纤伞架抗侧风，长柄可固定在背包侧筒。雨大时更好控制，收拢后需要更长的收纳位，适合玄关或车载。</p>
+            <div class="card-foot">
+              <span class="small">收纳友好度 ★★★☆☆</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">74</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="校园 轻量">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="学生书包侧袋插着一把薄荷色小伞，旁边是笔记本" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">校园 · 轻量</span>
+            <h3>校园色系小伞</h3>
+            <p>薄荷绿、雾蓝与燕麦色可选，伞面涂层易甩水。放进书包侧袋一整天不取也无妨，正是“乖乖的塞着今天不准拿出来”的校园版本。</p>
+            <div class="card-foot">
+              <span class="small">收纳友好度 ★★★★☆</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">112</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="旅行 防风">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="旅行背包外挂长伞，雨雾山谷背景下固定牢靠" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">旅行 · 防风</span>
+            <h3>车载外挂长伞</h3>
+            <p>伞身带固定卡扣，可挂在背包外挂系统或车门储物格。适合多雨长途路段，塞持后不易滑脱，随时可单手取出。</p>
+            <div class="card-foot">
+              <span class="small">收纳友好度 ★★★☆☆</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">58</span></button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="通勤 旅行">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=70" alt="双人共撑大伞收纳在行李袋外层，方便随时取用" loading="lazy" width="800" height="500"></div>
+          <div class="card-body">
+            <span class="tag">通勤 · 旅行</span>
+            <h3>双人共撑大伞</h3>
+            <p>伞面直径 110 厘米，可两人同行。折叠后较粗，需要宽口收纳袋配合。装在行李袋外层，做到“乖乖的塞着今天不准拿出来”又不影响取放。</p>
+            <div class="card-foot">
+              <span class="small">收纳友好度 ★★★☆☆</span>
+              <button class="like-btn" type="button" aria-pressed="false"><span aria-hidden="true">♥</span><span class="like-count">83</span></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-hint" id="emptyHint" aria-live="polite" hidden>没有匹配的伞型，换个关键词试试，比如“轻量”或“防风”。</p>
+    </div>
+  </section>
+
+  <section id="howto" aria-labelledby="howtoTitle">
+    <div class="wrap">
+      <span class="eyebrow">收纳指南</span>
+      <h2 id="howtoTitle">让伞乖乖待着：三步塞持法</h2>
+      <p class="lead">“乖乖的塞着今天不准拿出来”的核心动作只有三个，但每个动作都决定了后面一整天是否省心。</p>
+      <div class="steps">
+        <article class="step">
+          <h3>先甩水，再收拢</h3>
+          <p>收伞前用力甩三下，让伞面水珠顺着伞尖落下。再用伞带把伞面束紧，避免展开时弹开。这个动作只需两秒，却能让湿伞放进包里不渗水。</p>
+        </article>
+        <article class="step">
+          <h3>选好格子，垂直塞入</h3>
+          <p>把伞放进包袋侧袋或独立隔层，伞尖朝下、伞柄朝上。垂直放置最不容易滚动，也方便下一次取用。若用收纳筒，筒底建议留一个排水孔，避免积水。</p>
+        </article>
+        <article class="step">
+          <h3>固定挂环，锁住位置</h3>
+          <p>利用伞柄挂环或包袋扣件做二次固定，让伞在行走、奔跑、上下车时不位移。“乖乖的塞着今天不准拿出来”不是靠记性，而是靠结构。</p>
+        </article>
+        <article class="step">
+          <h3>湿伞与干物分区</h3>
+          <p>雨天务必把伞放在防水隔层，与电脑、书本、证件分开。若使用湿伞袋，回家后记得取出晾干，别让袋子成为潮气来源。</p>
+        </article>
+        <article class="step">
+          <h3>出门前的一次检查</h3>
+          <p>每天出门前摸一下侧袋，确认伞在原地、伞带系好。这个动作替代了整天反复翻包，让“塞着就别拿出来”的约定真正成立。</p>
+        </article>
+        <article class="step">
+          <h3>回家后的复位</h3>
+          <p>展开晾干一夜，第二天再折叠收回原位。把收纳流程固定下来后，伞就不会被随手丢在玄关、椅背或门口，收纳秩序也能长期维持。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="compare" aria-labelledby="compareTitle">
+    <div class="wrap">
+      <span class="eyebrow">参数速览</span>
+      <h2 id="compareTitle">不同伞型的收纳参数对比</h2>
+      <p>下表按折叠长度、重量、伞骨数与适配收纳位整理了六类常见伞型，帮助你判断哪一种更适合“乖乖的塞着今天不准拿出来”的使用节奏。</p>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr><th scope="col">伞型</th><th scope="col">折叠长度</th><th scope="col">重量</th><th scope="col">伞骨数</th><th scope="col">适配收纳位</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>三折通勤伞</td><td>约 22 厘米</td><td>约 240 克</td><td>6 骨</td><td>电脑包侧袋、双肩包前袋</td></tr>
+            <tr><td>超轻五折伞</td><td>约 17 厘米</td><td>约 180 克</td><td>5 骨</td><td>随身托特包、旅行前袋</td></tr>
+            <tr><td>防风加强长柄伞</td><td>约 86 厘米</td><td>约 520 克</td><td>8 骨</td><td>玄关收纳筒、车载伞槽</td></tr>
+            <tr><td>校园色系小伞</td><td>约 21 厘米</td><td>约 230 克</td><td>6 骨</td><td>学生书包侧袋</td></tr>
+            <tr><td>车载外挂长伞</td><td>约 78 厘米</td><td>约 480 克</td><td>8 骨</td><td>背包外挂、行李箱外层</td></tr>
+            <tr><td>双人共撑大伞</td><td>约 30 厘米</td><td>约 420 克</td><td>8 骨</td><td>宽口收纳袋、行李袋外层</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">提示：参数为常见区间，实际以产品标签为准。选购时优先确认包袋侧袋的深度与宽度，再决定伞的折叠长度。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faqTitle">关于收纳与使用的八个问题</h2>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">“乖乖的塞着今天不准拿出来”到底是什么意思？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>这是一句形象化的收纳约定：雨伞收好后固定在包袋或收纳筒的固定位置，整天不随意取出、不乱放，需要时再按取用路径拿出。它强调的是位置稳定和状态稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">折叠伞塞进电脑包会损坏电脑吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>关键在分区。把折叠伞放进独立的侧袋或防水隔层，与电脑仓位分开；雨天先用湿伞袋包好，回家取出晾干。这样收纳既稳固，也不会把潮气带进电器。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">伞在包里总是滑出来怎么办？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>优先选择带挂环或卡扣的伞柄，配合包袋扣件做二次固定。同时确认侧袋的深度至少覆盖伞身三分之二，开口处有松紧收口的侧袋会更稳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">湿伞怎么收纳才不会发霉？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>回家后第一时间取出并展开晾干，不要闷在湿伞袋里过夜。伞面可用干布轻拭，伞骨关节处保持通风。第二天折叠收回时确认已经干透。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">长柄伞能塞进双肩包吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>多数长柄伞长度在 78 至 86 厘米，普通双肩包放不下。更适合用车载伞槽、背包外挂系统或玄关收纳筒。如果确实需要随身，建议改用三折或五折伞。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">伞骨数量会影响收纳吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>会。伞骨越多，收拢后的直径通常越大，对收纳位宽度要求更高。6 骨三折伞在便携与抗风之间比较均衡，8 骨长柄伞更稳但更占空间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">出差旅行时怎么带伞最省事？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>选择 200 克以内的五折伞，放在随身包前袋，过安检时不用翻找。登机后可以留在包内不动，落地遇雨再取出，符合“乖乖的塞着今天不准拿出来”的减负逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">伞面涂层会不会影响收伞速度？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>荷叶涂层能减少水珠附着，甩水后收伞更快。但涂层需要定期清洁，避免油污覆盖。日常用清水冲洗并阴干即可，不要用硬刷摩擦伞面。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <span class="eyebrow">参与互动</span>
+      <h2 id="joinTitle">一起分享你的收纳方式</h2>
+      <p>你在通勤、旅行或校园里，是怎么让雨伞“乖乖的塞着今天不准拿出来”的？点赞、收藏、复制本页链接，或者展开看看其他读者的做法。</p>
+      <div class="panel">
+        <h3>本页互动</h3>
+        <p class="small">互动状态仅保存在当前页面，刷新后恢复初始。</p>
+        <div class="panel-actions">
+          <button class="mini-btn" id="likeAll" type="button" aria-pressed="false">点赞本页 <span id="likeAllCount">0</span></button>
+          <button class="mini-btn" id="favBtn" type="button" aria-pressed="false">收藏此页</button>
+          <button class="mini-btn" id="copyBtn" type="button">复制链接</button>
+          <button class="mini-btn" id="shareBtn" type="button">分享提示</button>
+          <button class="mini-btn" id="commentBtn" type="button" aria-expanded="false">展开评论</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li class="comment"><b>林小舟</b><p>三折伞放电脑包侧袋真的很稳，关键是要把伞带系紧，不然收拢后会松。</p></li>
+          <li class="comment"><b>阿芃</b><p>湿伞袋一定要每天拿出来晾，我有一次忘记取，第二天包里都是潮气。</p></li>
+          <li class="comment"><b>周末去徒步</b><p>长柄伞外挂在背包侧面很省事，但上山要注意别刮到树枝。</p></li>
+          <li class="comment"><b>Mia</b><p>五折伞出门太方便了，塞进小包一整天都不用惦记。</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>乖乖的塞着今天不准拿出来</h3>
+        <p>一份关于雨伞收纳、通勤装备与雨天行走方式的中文指南。我们希望每把伞都能待在该待的位置，在雨天可靠，在晴天安分。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul class="footer-links">
+          <li><a href="#about">关于品牌</a></li>
+          <li><a href="#picks">伞具精选</a></li>
+          <li><a href="#howto">收纳指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul class="footer-links">
+          <li><a href="#picks">雨伞收纳</a></li>
+          <li><a href="#compare">折叠伞参数</a></li>
+          <li><a href="#howto">湿伞处理</a></li>
+          <li><a href="#join">随身雨具</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 乖乖的塞着今天不准拿出来 · 内容仅作收纳与出行参考，产品参数以实际标签为准。</p>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"乖乖的塞着今天不准拿出来",
+  "url":"https://example.com/",
+  "description":"乖乖的塞着今天不准拿出来，一份关于雨伞收纳、雨天通勤与随身雨具的实用指南。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"乖乖的塞着今天不准拿出来"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  'use strict';
+
+  /* Mobile nav */
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var expanded=navToggle.getAttribute('aria-expanded')==='true';
+      navToggle.setAttribute('aria-expanded',String(!expanded));
+      mainNav.classList.toggle('open',!expanded);
+    });
+    mainNav.addEventListener('click',function(e){
+      if(e.target.tagName==='A'&&window.innerWidth<900){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    if(!toast)return;
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* Filter + search */
+  var searchInput=document.getElementById('searchInput');
+  var clearSearch=document.getElementById('clearSearch');
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var filterHint=document.getElementById('filterHint');
+  var emptyHint=document.getElementById('emptyHint');
+  var activeTag='all';
+
+  function applyFilter(){
+    var q=(searchInput&&searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var tags=(card.getAttribute('data-tags')||'');
+      var text=(card.textContent||'').toLowerCase();
+      var tagOk=(activeTag==='all')||tags.indexOf(activeTag)>-1;
+      var qOk=(!q)||text.indexOf(q)>-1||tags.toLowerCase().indexOf(q)>-1;
+      var show=tagOk&&qOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(filterHint){
+      var parts=[];
+      parts.push('当前标签：'+(activeTag==='all'?'全部':activeTag));
+      if(q)parts.push('关键词：'+q);
+      parts.push('显示 '+visible+' / '+cards.length+' 款');
+      filterHint.textContent=parts.join(' · ');
+    }
+    if(emptyHint)emptyHint.hidden=(visible!==0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeTag=chip.getAttribute('data-filter')||'all';
+      applyFilter();
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+  if(clearSearch){
+    clearSearch.addEventListener('click',function(){
+      if(searchInput){searchInput.value='';searchInput.focus();}
+      activeTag='all';
+      chips.forEach(function(c){c.classList.toggle('active',c.getAttribute('data-filter')==='all');});
+      applyFilter();
+    });
+  }
+  applyFilter();
+
+  /* Card likes */
+  Array.prototype.slice.call(document.querySelectorAll('.like-btn')).forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed',String(liked));
+      var countEl=btn.querySelector('.like-count');
+      if(countEl){
+        var n=parseInt(countEl.textContent,10)||0;
+        countEl.textContent=String(liked?n+1:Math.max(0,n-1));
+      }
+    });
+  });
+
+  /* FAQ accordion */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    if(!q)return;
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',String(open));
+    });
+  });
+
+  /* Panel interactions */
+  var likeAll=document.getElementById('likeAll');
+  var likeAllCount=document.getElementById('likeAllCount');
+  if(likeAll&&likeAllCount){
+    var likes=0;
+    likeAll.addEventListener('click',function(){
+      var active=likeAll.classList.toggle('active');
+      likeAll.setAttribute('aria-pressed',String(active));
+      likes=active?likes+1:Math.max(0,likes-1);
+      likeAllCount.textContent=String(likes);
+      showToast(active?'已点赞本页，感谢支持':'已取消点赞');
+    });
+  }
+
+  var favBtn=document.getElementById('favBtn');
+  if(favBtn){
+    favBtn.addEventListener('click',function(){
+      var active=favBtn.classList.toggle('active');
+      favBtn.setAttribute('aria-pressed',String(active));
+      favBtn.textContent=active?'已收藏 ✓':'收藏此页';
+      showToast(active?'已收藏，方便下次再看':'已取消收藏');
+    });
+  }
+
+  var copyBtn=document.getElementById('copyBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;ta.style.position='fixed';ta.style.left='-9999px';
+        document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}
+        catch(err){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      if(navigator.share){
+        navigator.share({title:document.title,text:'一份关于雨伞收纳与雨天通勤的指南',url:window.location.href})
+          .then(function(){showToast('已调起分享');})
+          .catch(function(){showToast('分享已取消，可复制链接手动分享');});
+      }else{
+        showToast('分享提示：复制链接后发送给朋友即可');
+      }
+    });
+  }
+
+  var commentBtn=document.getElementById('commentBtn');
+  var commentList=document.getElementById('commentList');
+  if(commentBtn&&commentList){
+    commentBtn.addEventListener('click',function(){
+      var shown=commentList.classList.toggle('show');
+      commentBtn.setAttribute('aria-expanded',String(shown));
+      commentBtn.textContent=shown?'收起评论':'展开评论';
+    });
+  }
+
+  /* Back to top */
+  var toTop=document.getElementById('toTop');
+  if(toTop){
+    window.addEventListener('scroll',function(){
+      toTop.classList.toggle('show',window.scrollY>420);
+    },{passive:true});
+    toTop.addEventListener('click',function(){
+      window.scrollTo({top:0,behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
